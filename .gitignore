@@ -1,0 +1,22 @@
+# Loop state
+.pi-loop-session
+.pi-loop-session.*
+
+# Swift / Xcode
+.build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.swiftpm/
+
+# Node / Bun
+node_modules/
+dist/
+bun.lockb
+*.tsbuildinfo
+
+# macOS
+.DS_Store
+
+# Generated (kept tracked intentionally? No, regenerate from openapi.yaml)
+protocol/generated/
